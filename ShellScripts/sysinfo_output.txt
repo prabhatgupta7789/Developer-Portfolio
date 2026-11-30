@@ -1,0 +1,21 @@
+==========================================
+System Information Report
+Name: Prabhat Gupta | Roll No: 2601730364
+Date: Mon Nov 30 14:21:18 UTC 2026
+==========================================
+
+--- CPU Information ---
+Model: AMD EPYC 9V74 80-Core Processor
+Cores: 2
+
+--- Memory Usage ---
+Total: 7.8Gi | Used: 1.8Gi
+
+--- Top 3 Processes by CPU ---
+    PID COMMAND         %CPU
+   1763 MainThread       3.1
+   1738 MainThread       1.3
+   1829 MainThread       0.7
+
+==========================================
+Report generated successfully.
