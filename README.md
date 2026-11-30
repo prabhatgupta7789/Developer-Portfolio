@@ -1,4 +1,4 @@
-# DeveloperPortfolio — CS Fundamentals Capstone
+# Developer-Portfolio — CS Fundamentals Capstone
 
 **Name:** Prabhat Gupta  
 **Roll No:** 2601730364  
