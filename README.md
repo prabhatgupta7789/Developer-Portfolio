@@ -5,7 +5,7 @@
 **University:** K.R. Manglam University (B.Tech CSE)  
 **GitHub:** [github.com/prabhatgupta7789](https://github.com/prabhatgupta7789)  
 **LinkedIn:** [linkedin.com/in/prabhat-gupta7789](https://www.linkedin.com/in/prabhat-gupta7789)  
-**Live Portfolio Website:** [https://prabhatgupta7789.github.io/DeveloperPortfolio/](https://prabhatgupta7789.github.io/DeveloperPortfolio/)
+**Live Portfolio Website:** [https://prabhatgupta7789.github.io/DeveloperPortfolio/](https://prabhatgupta7789.github.io/Developer-Portfolio/)
 
 ---
 
